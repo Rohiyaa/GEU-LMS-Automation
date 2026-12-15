@@ -34,7 +34,7 @@ GEHU-LMS-Automation/
 ## ⚙️ Installation (Developer Mode)
 1. Download or clone this repository:
    ```bash
-   git clone https://github.com/RohitSingh-04/GEU-LMS-Automation.git
+   git clone https://github.com/Rohiyaa/GEU-LMS-Automation.git
    ```
 2. Open **Google Chrome** and go to:
    ```
@@ -99,7 +99,7 @@ Defines how the extension integrates with Chrome and specifies where the script 
 ## 🧑‍💻 Author
 **Rohit Singh**  
 💼 Python & Web Developer  
-🌐 [GitHub](https://github.com/RohitSingh-04) | [LinkedIn](https://linkedin.com/in/rohiyaa)
+🌐 [GitHub](https://github.com/Rohiyaa) | [LinkedIn](https://linkedin.com/in/rohiyaa)
 
 ---
 
